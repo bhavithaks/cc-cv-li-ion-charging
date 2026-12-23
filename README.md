@@ -29,4 +29,4 @@ run('src/cc_cv_charging.m')
 
 ## output plot
 
-![cc-cv charging profile](docs/cc_cv_profile.png)
+![cc-cv charging profile](src/docs/cc_cv_profile.png)
